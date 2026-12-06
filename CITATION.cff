@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Empirical Auditing of Foundation Perturbation Models, AML-Stratified Post-Marketing Pharmacovigilance, and 1.25–2.00 Å Structure-Guided Pan-Mutant PROTAC Design for MEN1 (Menin–KMT2A) in Acute Myeloid Leukemia"
+message: "If you use this preprint, code, or datasets, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Jacob M.
+    family-names: Bailey
+    email: jacob.michael.bailey@gmail.com
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24910051"
+    description: "Zenodo Preprint DOI"
+repository-code: "https://github.com/jmbailey-bio/MEN1"
+url: "https://github.com/jmbailey-bio/MEN1"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-06"
+keywords:
+  - MEN1
+  - menin
+  - KMT2A
+  - NPM1
+  - acute myeloid leukemia
+  - revumenib
+  - ziftomenib
+  - bleximenib
+  - enzomenib
+  - OpenFDA FAERS
+  - differentiation syndrome
+  - QTc prolongation
+  - PROTAC
+  - CellGemma

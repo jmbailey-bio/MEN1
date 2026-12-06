@@ -3,7 +3,7 @@
 **Author:** Jacob M. Bailey¹\*  
 **Affiliation:** ¹Independent Researcher  
 **Correspondence:** [jacob.michael.bailey@gmail.com](mailto:jacob.michael.bailey@gmail.com) | **ORCID:** [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)  
-**Code & Data Repository:** [https://github.com/jmbailey-bio/MEN1](https://github.com/jmbailey-bio/MEN1)  
+**Code & Data Repository:** [https://github.com/jmbailey-bio/MEN1](https://github.com/jmbailey-bio/MEN1) | **Preprint DOI:** [10.5281/zenodo.24910051](https://doi.org/10.5281/zenodo.24910051)  
 **Manuscript Type:** Original Research / Translational Pharmacovigilance & Structure-Guided Degrader Preprint | **Date:** December 6, 2026  
 **Keywords:** *MEN1*, menin, *KMT2A*, *NPM1*, acute myeloid leukemia (AML), revumenib, ziftomenib, bleximenib, enzomenib, OpenFDA FAERS, differentiation syndrome, QTc prolongation, PROTAC, CellGemma
 
