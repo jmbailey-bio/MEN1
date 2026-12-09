@@ -1,10 +1,10 @@
-# Verified AI Target-Triage: *MEN1* (`ENSG00000133895`, Menin–KMT2A)
+# AI Target-Triage: *MEN1* (`ENSG00000133895`, Menin–KMT2A)
 
 Not yet passed internal AI review.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24910051.svg)](https://doi.org/10.5281/zenodo.24910051) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Reproducible analysis scripts, datasets, 300-DPI figures, and preprint manuscript accompanying:
+Analysis scripts, datasets, 300-DPI figures, and preprint manuscript accompanying:
 
 > **Empirical Auditing of Foundation Perturbation Models, AML-Stratified Post-Marketing Pharmacovigilance, and 1.25–2.00 Å Structure-Guided Pan-Mutant PROTAC Design for *MEN1* (Menin–KMT2A) in Acute Myeloid Leukemia**  
 > Jacob M. Bailey ([ORCID 0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772) | `jacob.michael.bailey@gmail.com`) | **Preprint DOI:** [10.5281/zenodo.24910051](https://doi.org/10.5281/zenodo.24910051)
