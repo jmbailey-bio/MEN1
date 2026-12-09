@@ -1,5 +1,7 @@
 # Verified AI Target-Triage: *MEN1* (`ENSG00000133895`, Menin–KMT2A)
 
+Not yet passed internal AI review.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24910051.svg)](https://doi.org/10.5281/zenodo.24910051) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Reproducible analysis scripts, datasets, 300-DPI figures, and preprint manuscript accompanying:
